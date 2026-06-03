@@ -1,0 +1,12 @@
+{
+  "name": "ramy",
+  "private": true,
+  "workspaces": ["packages/*", "apps/*"],
+  "scripts": {
+    "dev": "bun run --filter @ramy/server dev & bun run --filter @ramy/client dev",
+    "dev:server": "bun run --filter @ramy/server dev",
+    "dev:client": "bun run --filter @ramy/client dev",
+    "build": "bun run --filter @ramy/game build && bun run --filter @ramy/client build",
+    "typecheck": "bun run --filter '*' typecheck"
+  }
+}

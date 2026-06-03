@@ -1,0 +1,13 @@
+{
+  "name": "@ramy/server",
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "bun run --watch src/index.ts",
+    "start": "bun run src/index.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@ramy/game": "workspace:*"
+  }
+}
